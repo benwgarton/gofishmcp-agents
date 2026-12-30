@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gofishmcp/equipment-and-parts",
+  "title": "Go Fish MCP | Equipment and Parts from Dealers",
+  "description": "Search OHDA’s free network for dealer equipment, parts, trade-ins and rental returns near you.",
+  "version": "0.3.0",
+  "websiteUrl": "https://gofishmcp.com/agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gofishmcp.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gofish": {
+      "type": "http",
+      "url": "https://gofishmcp.com/mcp"
+    }
+  }
+}
